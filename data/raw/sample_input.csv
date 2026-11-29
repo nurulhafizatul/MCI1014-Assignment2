@@ -1,0 +1,6 @@
+transaction_id,date,description,amount,payment_method,category,transaction_type
+T001,2026-11-01,Lunch,8.50,E-wallet,Food,Expense
+T002,2026-11-02,Bus fare,3.00,Cash,Transport,Expense
+T003,2026-11-03,Books,35.00,Bank Transfer,Education,Expense
+T004,2026-11-04,Grocery,45.00,E-wallet,Groceries,Expense
+T005,2026-11-05,Movie,18.00,Cash,Entertainment,Expense
