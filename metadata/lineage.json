@@ -1,0 +1,40 @@
+
+{
+  "lineage_id": "LINEAGE-001",
+  "dataset_release": "v1.0.0",
+  "schema_version": "1.0",
+  "source": {
+    "source_identifier": "data/raw/sample_input.csv",
+    "source_type": "synthetic",
+    "record_count": 30
+  },
+  "processing": {
+    "ingestion_script": "src/ingest.py",
+    "preprocessing_script": "src/preprocess.py",
+    "output_file": "data/processed/controlled_dataset.csv",
+    "operations": [
+      "Read raw CSV file",
+      "Validate required columns",
+      "Check missing values",
+      "Check duplicate transaction IDs",
+      "Validate positive transaction amounts",
+      "Validate allowed payment methods",
+      "Validate allowed categories",
+      "Validate transaction types",
+      "Sort records by date and transaction ID"
+    ]
+  },
+  "output": {
+    "dataset_name": "Student Monthly Budget Transactions",
+    "expected_record_count": 30,
+    "column_count": 7
+  },
+  "reproducibility": {
+    "random_seed": "Not applicable",
+    "parameters": "Validation rules defined in preprocessing script",
+    "code_version": "To be updated after implementation",
+    "checksum": "To be generated after processing"
+  },
+  "created_date": "2026-11-30",
+  "notes": "Initial data lineage record. Actual output details and checksum must be verified after pipeline execution."
+}
