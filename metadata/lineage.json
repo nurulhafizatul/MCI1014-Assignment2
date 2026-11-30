@@ -28,16 +28,20 @@
     "dataset_name": "Student Monthly Budget Transactions",
     "record_count": 30,
     "column_count": 7,
-    "file_location": "data/processed/controlled_dataset.csv"
+    "file_location": "data/processed/controlled_dataset.csv",
+    "checksum_algorithm": "SHA-256",
+    "checksum": "bd59858f881e80994c044a999b8f7de613ad18c7768159cb2ac57feef1dec938"
   },
   "reproducibility": {
     "python_version": "3.11",
     "dependency_file": "requirements.txt",
-    "code_commit": "f44ebdd",
-    "checksum": "bd59858f881e80994c044a999b8f7de613ad18c7768159cb2ac57feef1dec938",
+    "code_commit": "8365e5609941f7d104d3748c5fe4c88677a8d304",
     "execution_method": "GitHub Actions",
-    "workflow": ".github/workflows/data-quality.yml"
+    "workflow": ".github/workflows/data-quality.yml",
+    "workflow_run": 14,
+    "workflow_run_id": "46337967290",
+    "execution_status": "success"
   },
   "created_date": "2026-11-30",
-  "notes": "Initial data lineage record. The processed dataset is generated through the automated DataOps pipeline."
+  "notes": "The processed dataset was generated through the automated DataOps pipeline. The recorded workflow run completed successfully."
 }
