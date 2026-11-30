@@ -39,7 +39,8 @@ MCI1014-Assignment2/
 │   ├── data_dictionary.md
 │   ├── data_card.md
 │   ├── change_record.md
-│   └── traceability.csv
+│   ├── traceability.csv
+│   └── ai_usage_declaration.md
 ├── metadata/
 │   ├── data_contract.json
 │   ├── dataset_manifest.json
