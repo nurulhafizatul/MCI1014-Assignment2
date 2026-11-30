@@ -26,15 +26,18 @@
   },
   "output": {
     "dataset_name": "Student Monthly Budget Transactions",
-    "expected_record_count": 30,
-    "column_count": 7
+    "record_count": 30,
+    "column_count": 7,
+    "file_location": "data/processed/controlled_dataset.csv"
   },
   "reproducibility": {
-    "random_seed": "Not applicable",
-    "parameters": "Validation rules defined in preprocessing script",
-    "code_version": "To be updated after implementation",
-    "checksum": "To be generated after processing"
+    "python_version": "3.11",
+    "dependency_file": "requirements.txt",
+    "code_commit": "f44ebdd",
+    "checksum": "To be calculated from the final processed CSV file",
+    "execution_method": "GitHub Actions",
+    "workflow": ".github/workflows/data-quality.yml"
   },
   "created_date": "2026-11-30",
-  "notes": "Initial data lineage record. Actual output details and checksum must be verified after pipeline execution."
+  "notes": "Initial data lineage record. The processed dataset is generated through the automated DataOps pipeline."
 }
