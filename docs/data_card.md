@@ -1,17 +1,21 @@
 
-# Data Card
+# Data Card: Student Monthly Budget Transactions
 
-## 1. Dataset Overview
-This dataset is a synthetic collection of student financial transactions developed for the AI-Assisted Monthly Student Budget Categoriser.
+## 1. Dataset Purpose
+This dataset is created for the AI-Assisted Monthly Student Budget Categoriser project. It is used to demonstrate data ingestion, preprocessing, validation and data quality monitoring.
 
-## 2. Purpose
-The dataset supports the development and testing of a system that categorises student spending based on transaction details.
+## 2. Data Source and Ownership
+- Source: Synthetic data generated for MCI1014 Assignment 2.
+- Owner: Assignment author.
+- Data type: Synthetic transaction records.
+- Permitted use: Academic work, testing and demonstration only.
+- No real student bank or financial records are used.
 
-## 3. Data Source
-The data was artificially generated for MCI1014 Assignment 2. It does not come from real students, bank accounts or e-wallet records.
+## 3. Data Consumers
+The intended consumers are the student developer, data processing scripts, automated data quality tests and the proposed budget categorisation application.
 
-## 4. Dataset Composition
-The sample dataset contains 30 transaction records and 7 columns:
+## 4. Dataset Description
+The dataset contains 30 synthetic transaction records with seven fields:
 - transaction_id
 - date
 - description
@@ -20,21 +24,31 @@ The sample dataset contains 30 transaction records and 7 columns:
 - category
 - transaction_type
 
-## 5. Intended Use
-The dataset is intended for:
-- Testing data ingestion and preprocessing.
-- Testing data quality rules.
-- Demonstrating transaction categorisation.
-- Supporting reproducible DataOps workflows.
+The target field for the proposed categorisation application is `category`.
 
-## 6. Limitations
-- The dataset contains only 30 records.
-- The data is synthetic and may not represent actual student spending behaviour.
-- The dataset is not suitable for drawing conclusions about the financial habits of the student population.
-- The dataset does not represent all possible transaction categories or payment methods.
+## 5. Data Assumptions
+- Each transaction has a unique transaction ID.
+- Transaction dates use YYYY-MM-DD format.
+- Transaction amounts must be greater than zero.
+- Payment methods and categories must follow the approved allowed values.
+- All records in this sample represent expenses.
 
-## 7. Ethical Considerations
-No real personal or financial information is included. The use of synthetic data reduces privacy risks and avoids exposing sensitive student financial records.
+## 6. Privacy and Ethical Considerations
+The dataset does not contain real names, bank account numbers, student IDs or other personal financial information. Data minimisation is applied by using only fields required for the project.
 
-## 8. Maintenance
-Changes to the dataset must be documented through a change record and dataset manifest. Data quality checks must be performed before a new dataset release is accepted.
+No external service or sponsor receives this dataset. Any future use of real financial data would require proper consent, access control, masking and approval.
+
+## 7. Representation and Limitations
+The dataset is small and synthetic. It may not represent the actual spending behaviour, income levels or financial circumstances of all students.
+
+The sample contains only expense transactions and does not represent income, refunds or all possible payment methods. Therefore, it cannot be used to claim real-world AI classification accuracy or reliable financial forecasting performance.
+
+## 8. Data Quality and Maintenance
+The dataset is checked for schema consistency, missing values, duplicate transaction IDs, invalid dates, invalid amounts, invalid categories and prohibited sensitive-data fields.
+
+The raw dataset is preserved. Preprocessing is performed through reproducible Python scripts, and the processed dataset is validated through GitHub Actions.
+
+## 9. Approval and Usage Status
+Status: Approved for academic demonstration using synthetic data only.
+
+Any future change involving real personal financial information must be reviewed for privacy, consent, security and ethical risks before approval.
