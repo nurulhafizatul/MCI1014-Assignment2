@@ -1,83 +1,68 @@
 
-# Data Change Record and Impact Analysis
+# Dataset Change Record
 
-## Project
-AI-Assisted Monthly Student Budget Categoriser
+## 1. Baseline Release
 
-## Baseline Dataset Release
-
+- Dataset: Student Monthly Budget Transactions
 - Release ID: v1.0.0
 - Schema Version: 1.0
 - Source: data/raw/sample_input.csv
-- Records: 30
-- Columns: 7
-- Status: Initial baseline release
+- Record Count: 30
+- Column Count: 7
+- Status: Validated through GitHub Actions
 
-The baseline dataset contains seven fields: transaction_id, date, description, amount, payment_method, category and transaction_type.
+The baseline release contains seven required fields:
+transaction_id, date, description, amount, payment_method, category and transaction_type.
 
-## Change 1: Schema-Compatible Change
+## 2. Proposed Schema-Compatible Change
 
-### Proposed Change
-Add an optional field named `merchant_note` to provide additional transaction descriptions.
+Change ID: CR-01
 
-### Change Type
-Schema-compatible additive change.
+Proposal: Add an optional field named `merchant_note`.
 
-### Impact Analysis
-The new field is optional and does not change the existing seven fields. Existing records can continue to be processed without providing a value for this field.
+Description:
+The new field may contain a short, non-sensitive note about a merchant or transaction. It is optional and does not change the meaning or validation of existing fields.
 
-### Compatibility
-This change is backward-compatible if the field is nullable and the existing fields retain their original names, data types and meanings.
+Impact:
+- Existing seven fields remain unchanged.
+- Existing processing logic can continue to use the original fields.
+- The schema version would be updated from 1.0 to 1.1 if the change is approved.
+- The change must pass schema and data quality tests before release.
 
-### Required Actions
-- Update the data contract.
-- Update the data dictionary.
-- Update the preprocessing script to support the optional field.
-- Run all data quality tests.
-- Record a new dataset release after validation.
+Status: Proposed only. Not implemented or released.
 
-### Proposed Version
-v1.1.0
+## 3. Breaking Change Scenario
 
-### Approval Status
-Proposed. Not implemented in the current dataset.
+Change ID: CR-02
 
-## Change 2: Breaking and Ethically Unacceptable Change
+Proposal: Rename the existing `transaction_id` field to `record_id` without maintaining backward compatibility.
 
-### Proposed Change
-Add real student bank account numbers and personal banking details to the transaction dataset.
+Impact:
+- Existing ingestion and preprocessing scripts may fail.
+- Data quality tests expecting `transaction_id` would fail.
+- Downstream applications and documentation would require updates.
 
-### Change Type
-Ethically unacceptable change and data governance violation.
+Decision: Reject direct implementation. A migration plan, updated contract, impact assessment and approval would be required before such a change.
 
-### Impact Analysis
-This change introduces sensitive personal financial information and increases privacy, security and misuse risks.
+## 4. Ethically Unacceptable Change
 
-It also changes the original data scope, which uses synthetic transaction records only.
+Change ID: CR-03
 
-### Compatibility
-This change is not accepted. The addition of sensitive personal banking information violates the project's data privacy principles.
+Proposal: Add real student bank account numbers or personal banking details to the dataset without consent or an approved purpose.
 
-### Required Actions
-- Reject the proposed change.
-- Do not collect or publish real banking details.
-- Continue using synthetic sample data.
-- Maintain the existing data contract and privacy requirements.
+Impact:
+- Creates privacy and financial data exposure risks.
+- Conflicts with data minimisation principles.
+- Increases the risk of unauthorised disclosure.
 
-### Approval Status
-Rejected.
+Decision: Rejected. Personal financial information must not be added to this academic demonstration dataset.
 
-## Change Review Summary
+## 5. Review and Approval Process
 
-| Item | Baseline | Compatible Change | Unacceptable Change |
-|---|---|---|---|
-| Release | v1.0.0 | Proposed v1.1.0 | Rejected |
-| Data scope | 7 existing fields | Optional additional field | Sensitive banking details |
-| Compatibility | Original contract | Backward-compatible | Not accepted |
-| Decision | Retained | Proposed | Rejected |
+All proposed changes must be reviewed by the dataset owner. The review must consider data quality, compatibility, privacy, security, ethical impact and related Assignment 1 requirements and risks.
 
-## Conclusion
+A change can only be released after the data contract, scripts, tests, documentation and dataset metadata have been updated and validated.
 
-The change impact analysis demonstrates that new data fields can be introduced when they maintain backward compatibility and follow the data contract.
+## 6. Final Recommendation
 
-Changes involving sensitive personal financial information must be rejected to protect student privacy and maintain ethical data governance.
+CR-01 may be considered for a future release after validation and approval. CR-02 requires a controlled migration plan. CR-03 must be rejected because it introduces unacceptable privacy risks.
