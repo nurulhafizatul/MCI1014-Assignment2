@@ -1,0 +1,65 @@
+
+{
+  "contract_name": "Student Monthly Budget Transaction Data",
+  "contract_version": "1.0.0",
+  "schema_version": "1.0",
+  "description": "Data contract for the AI-Assisted Monthly Student Budget Categoriser.",
+  "source": "Synthetic sample transaction data created for MCI1014 Assignment 2",
+  "primary_key": "transaction_id",
+  "columns": [
+    {
+      "name": "transaction_id",
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    {
+      "name": "date",
+      "type": "date",
+      "format": "YYYY-MM-DD",
+      "required": true
+    },
+    {
+      "name": "description",
+      "type": "string",
+      "required": true
+    },
+    {
+      "name": "amount",
+      "type": "number",
+      "required": true,
+      "minimum": 0.01
+    },
+    {
+      "name": "payment_method",
+      "type": "string",
+      "required": true,
+      "allowed_values": [
+        "Cash",
+        "E-wallet",
+        "Bank Transfer"
+      ]
+    },
+    {
+      "name": "category",
+      "type": "string",
+      "required": true,
+      "allowed_values": [
+        "Food",
+        "Transport",
+        "Education",
+        "Groceries",
+        "Entertainment"
+      ]
+    },
+    {
+      "name": "transaction_type",
+      "type": "string",
+      "required": true,
+      "allowed_values": [
+        "Expense",
+        "Income"
+      ]
+    }
+  ]
+}
