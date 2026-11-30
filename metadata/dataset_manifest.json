@@ -22,6 +22,6 @@
   "created_by": "MCI1014 Assignment 2",
   "code_commit": "f44ebdd",
   "status": "Validated by GitHub Actions",
-  "checksum": "To be calculated from the final processed CSV file",
+  "checksum": "bd59858f881e80994c044a999b8f7de613ad18c7768159cb2ac57feef1dec938",
   "notes": "Synthetic data only. No real student financial information is included."
 }
