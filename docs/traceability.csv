@@ -1,0 +1,6 @@
+
+Requirement_ID,Risk_ID,Requirement_Description,Contract_Rule,Quality_Test,Dataset_Release,Approval_Status
+A1-REQ-01,A1-RISK-01,Record student transactions with complete details,All required fields must not be empty,TC-01 Completeness Test,v1.0.0,Pending
+A1-REQ-02,A1-RISK-02,Support spending categorisation using transaction categories,Category must use an approved value,TC-02 Category Validity Test,v1.0.0,Pending
+A1-REQ-03,A1-RISK-03,Identify spending through different payment methods,Payment method must use an approved value,TC-03 Payment Method Validity Test,v1.0.0,Pending
+A1-REQ-04,A1-RISK-04,Prevent incorrect or repeated transaction records,Transaction ID must be unique and amount must be positive,TC-04 Uniqueness and Amount Validation,v1.0.0,Pending
