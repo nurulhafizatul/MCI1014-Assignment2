@@ -36,3 +36,10 @@ jobs:
       - name: Run data preprocessing
         run: |
           python src/preprocess.py
+
+      - name: Upload processed dataset
+        uses: actions/upload-artifact@v4
+        with:
+          name: controlled-dataset-v1.0.0
+          path: data/processed/controlled_dataset.csv
+          if-no-files-found: error
