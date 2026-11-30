@@ -1,0 +1,31 @@
+transaction_id,date,description,amount,payment_method,category,transaction_type
+T001,2026-11-01,Lunch,8.5,E-wallet,Food,Expense
+T002,2026-11-02,Bus fare,3.0,Cash,Transport,Expense
+T003,2026-11-03,Books,35.0,Bank Transfer,Education,Expense
+T004,2026-11-04,Grocery,45.0,E-wallet,Groceries,Expense
+T005,2026-11-05,Movie,18.0,Cash,Entertainment,Expense
+T006,2026-11-06,Breakfast,6.5,Cash,Food,Expense
+T007,2026-11-07,Train ticket,5.0,E-wallet,Transport,Expense
+T008,2026-11-08,Printing,4.0,Cash,Education,Expense
+T009,2026-11-09,Vegetables,12.0,Cash,Groceries,Expense
+T010,2026-11-10,Cinema,20.0,E-wallet,Entertainment,Expense
+T011,2026-11-11,Lunch,9.0,Cash,Food,Expense
+T012,2026-11-12,Grab ride,12.0,E-wallet,Transport,Expense
+T013,2026-11-13,Stationery,15.0,Bank Transfer,Education,Expense
+T014,2026-11-14,Milk,8.0,Cash,Groceries,Expense
+T015,2026-11-15,Game ticket,15.0,E-wallet,Entertainment,Expense
+T016,2026-11-16,Dinner,12.5,E-wallet,Food,Expense
+T017,2026-11-17,Bus fare,3.0,Cash,Transport,Expense
+T018,2026-11-18,Notebook,7.0,Cash,Education,Expense
+T019,2026-11-19,Rice,18.0,Bank Transfer,Groceries,Expense
+T020,2026-11-20,Concert,25.0,E-wallet,Entertainment,Expense
+T021,2026-11-21,Breakfast,5.5,Cash,Food,Expense
+T022,2026-11-22,Taxi,10.0,E-wallet,Transport,Expense
+T023,2026-11-23,Course notes,12.0,Bank Transfer,Education,Expense
+T024,2026-11-24,Bread,6.0,Cash,Groceries,Expense
+T025,2026-11-25,Bowling,12.0,Cash,Entertainment,Expense
+T026,2026-11-26,Lunch,8.0,E-wallet,Food,Expense
+T027,2026-11-27,Train fare,4.5,Cash,Transport,Expense
+T028,2026-11-28,Reference book,28.0,Bank Transfer,Education,Expense
+T029,2026-11-29,Chicken,16.0,E-wallet,Groceries,Expense
+T030,2026-11-30,Online movie,10.0,E-wallet,Entertainment,Expense
